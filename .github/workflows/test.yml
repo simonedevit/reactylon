@@ -5,17 +5,23 @@ on:
     branches:
       - main
 jobs:
-  test:
+  test-matrix:
+    name: test (Node.js ${{ matrix.node-version }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Node.js LTS lines declared in the "engines" field of package.json files
+        node-version: ['22.x', '24.x', '26.x']
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v2
+      - name: Set up Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v7
         with:
-          node-version: '^22.11.0'
+          node-version: ${{ matrix.node-version }}
 
       - name: Install dependencies
         run: |
@@ -24,3 +30,16 @@ jobs:
       - name: Run tests with Jest
         run: npm test
         working-directory: packages/library
+
+  # Single status check summing up the whole matrix: it is the "test" check required by
+  # the branch protection rule of main, so the rule doesn't need to change with the matrix.
+  test:
+    if: ${{ always() }}
+    needs: test-matrix
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check test matrix result
+        run: |
+          echo "Test matrix result: ${{ needs.test-matrix.result }}"
+          test "${{ needs.test-matrix.result }}" = "success"

@@ -16,8 +16,8 @@
         "@babylonjs/core": "^9.0.0"
     },
     "engines": {
-        "node": "^22.11.0",
-        "npm": "^10.9.0"
+        "node": "^22.11.0 || ^24.11.0 || ^26.13.0",
+        "npm": "^10.9.0 || ^11.6.1"
     },
     "author": "Simone De Vittorio",
     "license": "MIT"

@@ -1,12 +1,17 @@
 {
     "name": "reactylon",
     "version": "3.5.8",
-    "description": "A powerful multiplatform framework built on Babylon.js and React, designed to create interactive and immersive 3D experiences.",
+    "description": "Reactylon: a powerful multiplatform React framework built on Babylon.js, designed to create interactive and immersive 3D and XR (VR/AR/MR) experiences for web, mobile and headsets.",
     "type": "module",
     "main": "index.js",
     "types": "index.d.ts",
+    "author": "Simone De Vittorio",
     "homepage": "https://reactylon.com/docs",
+    "bugs": {
+        "url": "https://github.com/simonedevit/reactylon/issues"
+    },
     "repository": {
+        "type": "git",
         "url": "https://github.com/simonedevit/reactylon.git"
     },
     "scripts": {
@@ -19,7 +24,27 @@
         "test:debug": "NODE_OPTIONS=--experimental-vm-modules node --inspect-brk ../../node_modules/.bin/jest --runInBand",
         "release": "npm run build && npm run test && commit-and-tag-version --commit-all && git push --follow-tags && bash ../../scripts/publish.sh"
     },
-    "keywords": [],
+    "keywords": [
+        "reactylon",
+        "react",
+        "babylonjs",
+        "babylon.js",
+        "babylon",
+        "3d",
+        "webgl",
+        "webgpu",
+        "webxr",
+        "xr",
+        "vr",
+        "ar",
+        "mr",
+        "react-native",
+        "babylon-native",
+        "spatial-computing",
+        "react-renderer",
+        "jsx",
+        "gamedev"
+    ],
     "commit-and-tag-version": {
         "scripts": {
             "postchangelog": "bash ../../scripts/changelog.sh"
@@ -85,9 +110,8 @@
         "webpack-dev-server": "^5.0.4"
     },
     "engines": {
-        "node": "^22.11.0",
-        "npm": "^10.9.0"
+        "node": "^22.11.0 || ^24.11.0 || ^26.13.0",
+        "npm": "^10.9.0 || ^11.6.1"
     },
-    "author": "Simone De Vittorio",
     "license": "MIT"
 }
