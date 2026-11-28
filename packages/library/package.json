@@ -6,6 +6,7 @@
     "main": "index.js",
     "types": "index.d.ts",
     "author": "Simone De Vittorio",
+    "homepage": "https://reactylon.com/docs",
     "bugs": {
         "url": "https://github.com/simonedevit/reactylon/issues"
     },
