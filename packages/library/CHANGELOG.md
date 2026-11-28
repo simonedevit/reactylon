@@ -1,5 +1,30 @@
 # Reactylon - Changelog
 
+## [3.6.0](https://github.com/simonedevit/reactylon/compare/v3.5.8...v3.6.0) (2026-11-28)
+
+
+### Continuous integration
+
+* **general:** test on Node.js 22, 24 and 26 LTS [#20](https://github.com/simonedevit/reactylon/issues/20) ([e4a1fa1](https://github.com/simonedevit/reactylon/commit/e4a1fa17b16d008d4636ad0626f98476f3529c3b))
+
+
+### Chore
+
+* **general:** require lodash-es ^4.18.1 ([34a4f80](https://github.com/simonedevit/reactylon/commit/34a4f80593918251e1db2cbf85d23bb98990d550))
+* **general:** align @babylonjs/gui with @babylonjs/core ([b3e7b25](https://github.com/simonedevit/reactylon/commit/b3e7b2554a8d9553e102beb111c830232a0fb8f4))
+* **general:** fix vulnerable dependencies ([32237b7](https://github.com/simonedevit/reactylon/commit/32237b7adffed0fa93b7aede0932d6af6ba6b69a))
+* **general:** restore homepage in npm package metadata ([7629ed5](https://github.com/simonedevit/reactylon/commit/7629ed568d0bfd69791ad073c0197b3079993943))
+* **general:** declare Node.js 24 and 26 LTS support [#20](https://github.com/simonedevit/reactylon/issues/20) ([4126b97](https://github.com/simonedevit/reactylon/commit/4126b9709c86bca1bb82868a5d7385b66bc3252d))
+* **general:** update npm package metadata ([68358b0](https://github.com/simonedevit/reactylon/commit/68358b0994add3a73908630b8b99c47fd24fc8a0))
+
+
+### Documentation
+
+* simplify starter scene in README.md ([0e28d8f](https://github.com/simonedevit/reactylon/commit/0e28d8ff9ef0ce9c2149f8d8c95ef3215ae34348))
+* remove antialias prop from Engine component in README.md ([3e928c6](https://github.com/simonedevit/reactylon/commit/3e928c6f2940df3a2e0b8ccc418b0d7f54f4ae19))
+* **readme:** rename demo video to intro.mp4 ([3969ff7](https://github.com/simonedevit/reactylon/commit/3969ff7963460b06d0ef7f6dad995395e66a851e))
+* **readme:** add demo video and revamp hero section ([cdf732f](https://github.com/simonedevit/reactylon/commit/cdf732ffcf0010d4c883f095b250fbbb8488ecd7))
+
 ## [3.5.8](https://github.com/simonedevit/reactylon/compare/v3.5.7...v3.5.8) (2026-05-14)
 
 

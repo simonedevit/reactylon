@@ -1,6 +1,6 @@
 {
     "name": "reactylon",
-    "version": "3.5.8",
+    "version": "3.6.0",
     "description": "Reactylon: a powerful multiplatform React framework built on Babylon.js, designed to create interactive and immersive 3D and XR (VR/AR/MR) experiences for web, mobile and headsets.",
     "type": "module",
     "main": "index.js",
