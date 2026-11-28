@@ -28,14 +28,23 @@
         "./packages/library"
     ],
     "devDependencies": {
-        "concurrently": "^8.2.1",
+        "@babylonjs/gui": "9.0.0",
         "@commitlint/cli": "^19.2.1",
         "@commitlint/config-conventional": "^19.1.0",
+        "concurrently": "^8.2.1",
         "husky": "^9.0.11",
         "lint-staged": "^15.2.2",
         "prettier": "3.2.5",
         "tsc-files": "^1.1.4",
         "typescript": "^5.4.5"
+    },
+    "overrides": {
+        "nodemon": {
+            "minimatch": "^11.0.1"
+        },
+        "sockjs": {
+            "uuid": "^11.1.1"
+        }
     },
     "engines": {
         "node": "^22.11.0 || ^24.11.0 || ^26.13.0",
