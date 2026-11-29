@@ -151,7 +151,7 @@ const packages = {
     },
 };
 
-(async () => {
+void (async () => {
     Object.values(packages).forEach(async ({ index, declarationsFilename, constructorsFilename, babylonPackage }) => {
         const jsxElements = await createJsxBabylonElements(index, babylonPackage);
         const declarationsContent = `

@@ -43,7 +43,7 @@ export const Scene = ({ children, sceneOptions, onSceneReady, isGui3DManager, xr
     const Bridge = useContextBridge();
 
     useEffect(() => {
-        (async () => {
+        void (async () => {
             if (engine) {
                 const canvas = rest.canvas as HTMLCanvasElement;
 

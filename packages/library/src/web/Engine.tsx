@@ -79,7 +79,7 @@ export const Engine = ({
     const isMultipleScene = children.length > 1;
 
     useEffect(() => {
-        (async () => {
+        void (async () => {
             let canvas = null;
             if (!isMultipleCanvas) {
                 canvas = canvasRef.current;
